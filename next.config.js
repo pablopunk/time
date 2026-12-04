@@ -24,7 +24,7 @@ module.exports = {
           {
             key: 'Content-Security-Policy',
             value:
-              "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'",
+              "default-src 'self'; script-src 'self' 'unsafe-inline' https://hello.notflix.us; connect-src 'self' https://hello.notflix.us; style-src 'self' 'unsafe-inline'; frame-ancestors 'none'",
           },
         ],
       },
