@@ -2,20 +2,6 @@ const path = require('path')
 
 module.exports = {
   outputFileTracingRoot: __dirname,
-  async rewrites() {
-    return [
-      {
-        source: '/goat',
-        destination: 'https://time.goatcounter.com/count',
-        locale: false,
-      },
-      {
-        source: '/count.js',
-        destination: 'https://gc.zgo.at/count.js',
-        locale: false,
-      },
-    ]
-  },
   async headers() {
     return [
       {

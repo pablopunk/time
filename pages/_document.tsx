@@ -5,7 +5,6 @@ export default class MyDocument extends Document {
     return (
       <Html>
         <Head>
-          <script data-goatcounter="/goat" async src="/count.js"></script>
           <script defer src="https://hello.notflix.us/hello.js" data-website-id="1ad4f7bc-15b0-4149-82d6-dfec9d2f7e25" data-exclude-search="true"></script>
           <link
             rel="apple-touch-icon"
